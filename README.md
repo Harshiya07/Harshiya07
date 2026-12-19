@@ -68,16 +68,16 @@ A team of AI agents that researches a topic, writes a cited report and fact-chec
 <p><img src="https://skillicons.dev/icons?i=cpp,python,ts,js,dart,html,css" alt="C++, Python, TypeScript, JavaScript, Dart, HTML, CSS" /></p>
 
 ### Libraries & Frameworks
-<p><img src="https://skillicons.dev/icons?i=vue,nextjs,react,django,flask,tailwind,flutter" alt="Vue, Next.js, React, Django, Flask, Tailwind CSS, Flutter" /></p>
+<p><img src="https://skillicons.dev/icons?i=react,django,flask,flutter" alt="React, Django, Flask, Flutter" /></p>
 
 ### AI & ML
 <p><img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV" /></p>
 
 ### Dev Tools
-<p><img src="https://skillicons.dev/icons?i=git,github,aws,firebase,vercel,vite,figma,vscode" alt="Git, GitHub, AWS, Firebase, Vercel, Vite, Figma, VS Code" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,aws,figma,vscode" alt="Git, GitHub, AWS, Figma, VS Code" /></p>
 
 ### Databases
-<p><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" alt="PostgreSQL, MySQL, Supabase" /></p>
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" /></p>
 
 ---
 
