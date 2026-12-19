@@ -9,7 +9,7 @@
 
 </div>
 
-- 💻 Building **full-stack web apps** with **Vue**, **Next.js** and **Flask**
+- 💻 Building **full-stack web apps** with **React**, **Django** and **Flask**
 - 🤖 Exploring **multi-agent AI** and **machine learning** in real products
 - 🎓 Capstone: **RotNot**, an edge-AI box that grades food freshness using a camera and a gas sensor
 - 📫 Reach me: **[harshiyajoshihj@gmail.com](mailto:harshiyajoshihj@gmail.com)**
@@ -31,7 +31,7 @@ A smart box that looks at and smells your produce, then grades it from Fresh to 
 - Camera model and methane sensor work together on a **Jetson Nano**, with no cloud needed for grading
 - Identifies **6 foods** with **86.3%** freshness-stage accuracy on days it never saw in training
 - Team capstone; I worked on the **Jetson Nano** deployment
-- Tech: **PyTorch, EfficientNet-B0, ONNX Runtime, OpenCV, Flutter, Firebase**
+- Tech: **PyTorch, EfficientNet-B0, ONNX Runtime, OpenCV, Flutter**
 
 ### 💳 [Credit Card Analytics Dashboard](https://github.com/Harshiya07/Credit-Card-Transaction-Customer-Analytics-Dashboard)
 Power BI dashboard on **10,000+ customer records**, covering revenue, transactions and customer segments.
@@ -41,13 +41,13 @@ Power BI dashboard on **10,000+ customer records**, covering revenue, transactio
 Campus emergency alerts with a one-tap safety check-in and a live roll call for security.
 - Installable **PWA** and **Android app** with push notifications, hold-to-SOS and an offline outbox
 - Control room with a live campus map, help queue and per-building roll call
-- Tech: **Vue 3, TypeScript, Pinia, PostgreSQL, Vercel, Capacitor**
+- Tech: **TypeScript, Pinia, PostgreSQL, Capacitor**
 
 ### 🔎 [DIG Research Agent](https://github.com/Harshiya07/dig-research-agent) · [Live demo](https://dig-research-agent.vercel.app)
 A team of AI agents that researches a topic, writes a cited report and fact-checks it.
 - Researcher agents search the web and Wikipedia **in parallel**
 - Supporting quotes are **verified by code** against the source pages, so the model can't inflate its own trust score
-- Tech: **Next.js, React, TypeScript, Gemini, Tailwind CSS**
+- Tech: **React, TypeScript, Gemini**
 
 ---
 
