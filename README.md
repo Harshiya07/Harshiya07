@@ -9,7 +9,7 @@
 
 </div>
 
-- 💻 Building **full-stack web apps** with **React**, **Django** and **Flask**
+- 💻 Currently working on **full-stack** and **web dev** projects
 - 🤖 Exploring **multi-agent AI** and **machine learning** in real products
 - 🎓 Capstone: **RotNot**, an edge-AI box that grades food freshness using a camera and a gas sensor
 - 📫 Reach me: **[harshiyajoshihj@gmail.com](mailto:harshiyajoshihj@gmail.com)**
